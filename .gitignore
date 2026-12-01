@@ -1,0 +1,27 @@
+## .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+coverage/
+artifacts/
+publish/
+*.log
+
+## IDE
+.idea/
+.vscode/
+*.DotSettings.user
+
+## Secrets and local config
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+.env.*
+
+## OS
+.DS_Store
+Thumbs.db
