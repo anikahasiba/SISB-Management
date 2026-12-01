@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="SISB.API/SISB.API.csproj" />
+    <Project Path="SISB.Web.API/SISB.Web.API.csproj" />
+  </Folder>
+  <Folder Name="/Business/">
+    <Project Path="SISB.Facade/SISB.Facade.csproj" />
+  </Folder>
+  <Folder Name="/Library/">
+    <Project Path="SISB.DataAccess/SISB.DataAccess.csproj" />
+    <Project Path="SISB.Entities/SISB.Entities.csproj" />
+    <Project Path="SISB.Framework/SISB.Framework.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="SISB.Web.UI/SISB.Web.UI.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="tests/SISB.UnitTests/SISB.UnitTests.csproj" />
+    <Project Path="tests/SISB.IntegrationTests/SISB.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
