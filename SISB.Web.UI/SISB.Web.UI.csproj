@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RootNamespace>SISB.Web.UI</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SISB.Entities/SISB.Entities.csproj" />
+    <ProjectReference Include="../SISB.Facade/SISB.Facade.csproj" />
+    <ProjectReference Include="../SISB.Framework/SISB.Framework.csproj" />
+  </ItemGroup>
+</Project>
